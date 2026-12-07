@@ -95,7 +95,8 @@ An example project (written by me) is available.
 
 ## Note on Teamwork and Responsibility
 
-You are expected to work professionally with your teammates. If I receive substantive complaints about a student who is failing to meet their responsibilities within the group, that student may lose points on the project individually.
+You are expected to work professionally with your teammates. If I receive substantive complaints about a student who is failing to meet their responsibilities within the group, or if I observe repeated signals of non-contribution such as repeated non-attendance at group project meetings, the student may lose individual points or be re-assigned into their own group.
+
 
 
 
