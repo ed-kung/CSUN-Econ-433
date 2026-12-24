@@ -9,7 +9,7 @@ nav_order: 1
 
 ![course logo](/CSUN-Econ-433/assets/images/logo.jpg)
 
-## Fall 2026 Syllabus
+## Spring 2027 Syllabus
 {: .no_toc }
 
 ## Table of Contents
@@ -31,11 +31,11 @@ nav_order: 1
 
 ### Meetings
 
-- Section 01: MW 1:00pm - 2:15pm @ Bookstein 2212
+- Section 01: MW 11:30am - 12:45pm @ Bookstein 2212
 
 ### Office Hours
 
-- M 2:20pm - 3:20pm @ Bookstein 4252 
+- M 10:25am - 11:25am @ Bookstein 4252 
 
 ### Course Organization
 
@@ -47,7 +47,7 @@ This course meets in-person for one lecture a week and one lab session a week.
     
 	Everyone starts with full credit. Attendance will be checked randomly or if the classroom looks half empty. Those not present when attendance is checked will lose 1 attendance point (out of 10 total).
 
-- **Homework Assignments (20%)** 
+- **Homework Assignments (15%)** 
 
     Weekly homework assignments will consist of a variety of activities, including reading assignments, writing assignments, and online Canvas quizzes.
 
@@ -55,7 +55,7 @@ This course meets in-person for one lecture a week and one lab session a week.
 
     In-class lab sessions where you get hands-on experience working with data analysis relevant to public economics. Each lab session will require you to complete a short statistical programming assignment in-class.
     
-- **Midterm Exams (25%)**
+- **Midterm Exams (30%)**
 
 	There will be two midterm exams that test your understanding of the course material. These will be in-person, on-paper exams that test both theoretical understanding and empirical skills.
 	
@@ -67,9 +67,9 @@ This course meets in-person for one lecture a week and one lab session a week.
 
     You can earn extra credit (up to 5 points) for contributing interesting or insightful questions or comments during class. Maximum of 1 point per lecture.
 
-- **Coursera Microcredential Extra Credit (10%)**
+- **Coursera Microcredential Extra Credit (5%)**
 
-    You can earn 10 points of extra credit for completing the Coursera course *Introduction to R Programming for Data Science*. You must log in through the Canvas link and using your CSUN email address.
+    You can earn 5 points of extra credit for completing the Coursera course *Introduction to R Programming for Data Science*. You must log in through the Canvas link and using your CSUN email address.
 
 - **Grading Scale**
 
@@ -97,28 +97,32 @@ This course meets in-person for one lecture a week and one lab session a week.
 
 | Week | Dates         | Monday                               | Wednesday                                   |  
 | ---: | :------------ | :----------------------------------- | :------------------------------------------ | 
-|    1 | 8/24, 8/26    | Intro & Review of Micro Principles   | Lab 1: Introduction to IPUMS                |   
-|    2 | 8/31, 9/2     | Public Policy Rationales             | Lab 2: Introduction to R                    |
-|    3 | 9/7, 9/9      | **NO CLASS - LABOR DAY**             | Lab 3: Summary Statistics                   |
-|    4 | 9/14, 9/16    | Social Choice Theory                 | Lab 4: Combining Datasets                   |
-|    5 | 9/21, 9/23    | Economics of Education               | Lab 5: Data Visualization                   |
-|    6 | 9/28, 9/30    | Economics of Healthcare              | **MIDTERM 1**                               |
-|    7 | 10/5, 10/7    | Linear Regressions I                 | Lab 6: Linear Regressions I                 |
-|    8 | 10/12, 10/14  | Linear Regressions II                | Lab 7: Linear Regressions II                |
-|    9 | 10/19, 10/21  | Research Design                      | Lab 8: Linear Regressions III               |
-|   10 | 10/26, 10/28  | Difference-in-Differences            | Lab 9: Difference-in-Differences            |
-|   11 | 11/2, 11/4    | **MIDTERM 2**                        | Data Project Demo                           |
-|   12 | 11/9, 11/11   | Group Meeting #1                     | **NO CLASS - VETERANS DAY**                 |
-|   13 | 11/16, 11/18  | Economics of Home Sharing            | Group Meeting #2                            |
-|   14 | 11/23, 11/25  | Economics of Housing Regulations     | **NO CLASS - HAPPY THANKSGIVING**           |
-|   15 | 11/30, 12/2   | Economics of Digital Platforms       | Group Meeting #3                            |
-|   16 | 12/7, 12/9    | Group Meeting #4                     | Group Meeting #5                            |    
+|    1 | 1/18, 1/20    | **NO CLASS**                         | Intro & Review of Micro Principles          |   
+|    2 | 1/25, 1/27    | Lab 1: Introduction to IPUMS         | Public Policy Rationales                    |
+|    3 | 2/1, 2/3      | Lab 2: Introduction to R             | Social Choice Theory                        |
+|    4 | 2/8, 2/10     | Lab 3: Summary Statistics            | Economics of Education                      |
+|    5 | 2/15, 2/17    | Lab 4: Combining Datasets            | Economics of Healthcare                     |
+|    6 | 2/22, 2/24    | **NO CLASS**                         | Lab 5: Data Visualization                   |
+|    7 | 3/1, 3/3      | **MIDTERM 1**                        | Linear Regressions I                        |
+|    8 | 3/8, 3/10     | Lab 6: Linear Regressions I          | Linear Regressions II                       |
+|    9 | 3/15, 3/17    | **NO CLASS - SPRING BREAK**          | **NO CLASS - SPRING BREAK**                 |
+|   10 | 3/22, 3/24    | Lab 7: Linear Regressions II         | Research Design                             |
+|   11 | 3/29, 3/31    | Lab 8: Linear Regressions III        | **NO CLASS - FARMWORKERS DAY**              | 
+|   12 | 4/5, 4/7      | Difference-in-Differences            | Lab 9: Difference-in-Differences            |
+|   13 | 4/12, 4/14    | **MIDTERM 2**                        | Data Project Demo                           |
+|   14 | 4/19, 4/21    | TBD                                  | Group Meeting #1                            | 
+|   15 | 4/26, 4/28    | Group Meeting #2                     | Group Meeting #3                            |
+|   16 | 5/3, 5/5      | Group Meeting #3                     | **ORAL EXAMS**                              |
+
 
 Final Exam:
 
-In lieu of a final exam, we will be having group project presentations.
+In lieu of a traditional final exam, individual oral examinations will be conducted. During each 5-minute oral exam, the student will be asked questions related to their group project. More details [here](/CSUN-Econ-433/group-project).
 
-- Date and location TBD
+Oral exams will be conducted at the instructor's office (BB 4252) and will be pre-scheduled. Each student will have a 5-minute slot. Project groups will be scheduled together. Oral exams will be held during the following times:
+
+- Wednesday 5/5 11:30am - 12:45pm @ Bookstein 4252
+- Wednesday 5/12 10:15am - 12:15pm @ Bookstein 4252
 
 
 ---
@@ -158,12 +162,6 @@ By the end of the course, you will be able to:
 **Course Website**
 
 All of the required lab materials are available for free and contained on this website.
-
-**Packback (Required)**
-
-<img src="assets/images/packback.jpg" width="100">
-
-The discussion assignments in this course must be completed via [Packback](https://www.packback.co), using the link provided in Canvas. You should automatically be subscribed through **MyCSUNDigitalAccess**. If for some reason you opted out or are unsubscribed, you will need to pay for a subscription.
 
 **Textbook (Optional)**
 
@@ -207,11 +205,9 @@ My preferred form of communication is in-person after class or at office hours, 
 
 Requests for absences, extensions, or late submissions must be submitted by email with accompanying documentation. Only unanticipated family and medical emergencies, or other extraordinary events, will be considered valid reasons. Events that could have reasonably been anticipated, such as heavy academic workload, busy work schedule, or friends' birthday parties, will not be accepted as valid reasons.
 
-No makeups will be given for the midterms. If you have a valid reason for missing a midterm, you will be excused from the midterm. The weight of the midterm for your final grade will be allocated to the final exam.
-
 **AI Policy / Own Your Work Policy**
 
-You are allowed to use AI for any at-home assignments to help refine your writing and your thinking. However, you are not allowed to directly submit AI generated content, either in part or in whole, and **you must be able to understand and explain any material that you submit**.
+You are allowed to use AI for any take-home assignments to help refine your writing and your thinking. However, you are not allowed to directly submit AI generated content, either in part or in whole, and **you must be able to understand and explain any material that you submit**.
 
 You may at any time be asked to verbally explain your submissions on any assignment. If you cannot demonstrate a level of understadning consistent with the submitted work, you may receive a penalty on the assignment (including potentially a zero), and you may be referred to Student Affairs.
 

@@ -14,7 +14,8 @@ There will be a group data project. Students will:
 - Acquire the necessary data.
 - Conduct the analysis.
 - Write a final report.
-- Present the results to the class.
+- Film a video presentation.
+- Answer questions in an individual oral assessment.
 
 - TOC
 {:toc}
@@ -23,6 +24,7 @@ There will be a group data project. Students will:
 
 1. Research report
 2. Presentation
+3. Oral assessment
 
 ## Research Report
 
@@ -55,7 +57,7 @@ The research report must be submitted as a Google Doc. Be sure to give edit acce
 
 ## Presentation
 
-The group will report their findings to the class. The presentation should be 10-15 minutes long and use Google Slides. The group should be prepared to answer questions from the floor about their research.
+The group will report their findings in a video presentation. The presentation should be 10-15 minutes long, use Google Slides or Powerpoint, and be uploaded to YouTube.  The video does not need to be made public, but a link must be provided.
 
 ## Grading
 
@@ -67,20 +69,37 @@ The research project will be graded holistically on the following factors:
 - **Professionalism**. Were the report and presentation formatted professionally and attractively? Was the language professional? Were the appropriate tables and figures included? Were references properly cited?
 - **Mastery**. Did the group demonstrate a mastery of the topic? Were they able to answer questions appropriately and accurately during the presentation?
 
+## Oral Examination
+
+In addition to the report and the presentation, which are graded as a group, each student will be assessed individually in a 5-minute oral examination. During the assessment, each student will be asked 2 questions about their group project. The questions will vary from student to student. Example questions include:
+
+- Explain why you chose the variables you included in the regression.
+- Explain why you didn't choose (this or that variable) to include in the regression.
+- In what way might your result be biased based on (above choice)?
+- What is the leading alternative explanation for your finding?
+
+Each answer will be graded on the following rubric:
+
+| Level              | Description                                                                       |
+| ------------------ | --------------------------------------------------------------------------------- |
+| Advanced           | The answer is accurate and displays a nuanced understanding of the subject matter | 
+| Satisfactory       | The answer is accurate and displays a simple or basic understanding of the subject matter | 
+| Unsatisfactory     | The answer is inaccurate or displays a confused understanding of the subject matter |
+
+Each "advanced" answer will add 10 points to your individual score on the group project (maximum 100), whereas each "unsatisfactory" answer will remove 10 points from your individual score on the group project (minimum 0).
+
 ## Important Dates
 
-- **Tuesday 11/3**: Group formation due
-- **Sunday 11/8**: Topic proposal due
-- **Monday 11/16**: Progress Report #1 Due
-- **Monday 11/30**: Progress Report #2 Due
-- **Monday 12/7**: Progress Report #3 Due
-- **Monday 12/14**: Final Report/Paper Due
-- **TBD**: Prsentation Due 
+- **Friday 4/16**: Group formation and topic proposal due
+- **Friday 4/23**: Progress Report #1 Due
+- **Friday 4/30**: Progress Report #2 Due
+- **Wednesday 5/12**: Final Report and Presentation Due 
 
 ## Grading
 
-- Progress Reports (15 pts)
-- Final Report and Presentation (100 pts)
+- Progress Reports (10 pts)
+- Final Report and Presentation (90 pts)
+- Oral Exam (+/- 20 points)
 
 Each progress report is a draft of the final paper, plus submission of relevant code. Each progress report is worth 5 points and will simply be graded on whether or not you followed instructions and listened to feedback, not on the accuracy of the results or the polish of the report.
 
