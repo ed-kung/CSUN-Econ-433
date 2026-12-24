@@ -103,19 +103,19 @@ This course meets in-person for one lecture a week and one lab session a week.
 |    4 | 2/8, 2/10     | Lab 3: Summary Statistics            | Economics of Education                      |
 |    5 | 2/15, 2/17    | Lab 4: Combining Datasets            | Economics of Healthcare                     |
 |    6 | 2/22, 2/24    | **NO CLASS**                         | Lab 5: Data Visualization                   |
-|    7 | 3/1, 3/3      | **MIDTERM 1**                        | Linear Regressions I                        |
+|    7 | 3/1, 3/3      | **MIDTERM 1**{: style="color: red"}  | Linear Regressions I                        |
 |    8 | 3/8, 3/10     | Lab 6: Linear Regressions I          | Linear Regressions II                       |
 |    9 | 3/15, 3/17    | **NO CLASS - SPRING BREAK**          | **NO CLASS - SPRING BREAK**                 |
 |   10 | 3/22, 3/24    | Lab 7: Linear Regressions II         | Research Design                             |
 |   11 | 3/29, 3/31    | Lab 8: Linear Regressions III        | **NO CLASS - FARMWORKERS DAY**              | 
 |   12 | 4/5, 4/7      | Difference-in-Differences            | Lab 9: Difference-in-Differences            |
-|   13 | 4/12, 4/14    | **MIDTERM 2**                        | Data Project Demo                           |
+|   13 | 4/12, 4/14    | **MIDTERM 2**{: style="color: red"}  | Data Project Demo                           |
 |   14 | 4/19, 4/21    | TBD                                  | Group Meeting #1                            | 
 |   15 | 4/26, 4/28    | Group Meeting #2                     | Group Meeting #3                            |
-|   16 | 5/3, 5/5      | Group Meeting #3                     | **ORAL EXAMS**                              |
+|   16 | 5/3, 5/5      | Group Meeting #3                     | **ORAL EXAMS**{: style="color: red"}        |
 
 
-Final Exam:
+**Final Exam:**
 
 In lieu of a traditional final exam, individual oral examinations will be conducted. During each 5-minute oral exam, the student will be asked questions related to their group project. More details [here](/CSUN-Econ-433/group-project).
 
