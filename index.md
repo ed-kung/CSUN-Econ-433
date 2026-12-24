@@ -113,7 +113,7 @@ This course meets in-person for one lecture a week and one lab session a week.
 |   14 | 4/19, 4/21    | TBD                                  | Group Meeting #1                            | 
 |   15 | 4/26, 4/28    | Group Meeting #2                     | Group Meeting #3                            |
 |   16 | 5/3, 5/5      | Group Meeting #3                     | **ORAL EXAMS**{: style="color: red"}        |
-
+|   17 | 5/12          | **NO CLASS**                         | **ORAL EXAMS**{: style="color: red"}        |
 
 **Final Exam:**
 
